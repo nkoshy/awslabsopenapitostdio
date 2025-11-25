@@ -132,6 +132,21 @@ def enhanced_operation(param: str) -> Dict[str, Any]:
     return transform_data(data)
 ```
 
+## Sample Generated Code
+
+Check out the `samples/` directory for a complete example of generated MCP server code. The sample includes:
+- A simple User API OpenAPI specification
+- Generated server with 5 CRUD operation tools
+- Type definitions with Pydantic models
+- Complete documentation
+
+You can run the sample directly:
+```bash
+cd samples/example-api
+pip install -r requirements.txt
+python server.py
+```
+
 ## Examples
 
 ### Example 1: Petstore API
