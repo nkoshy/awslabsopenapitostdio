@@ -1,0 +1,4 @@
+# Generated MCP Server Requirements
+fastmcp>=2.10.2
+httpx>=0.28.1
+pydantic>=2.11.7

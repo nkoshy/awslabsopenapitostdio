@@ -33,9 +33,10 @@ ENV/
 *.swo
 *~
 
-# Generated files
+# Generated files (but keep samples/)
 generated/
 generated-*/
+!samples/
 example-petstore/
 
 # Testing
